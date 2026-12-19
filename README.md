@@ -1,7 +1,7 @@
 ```
 Leafense License V1
 
-SH (Software Holder): Leafole Labs
+SH (Software Holder): (add here)
 
 Resumo (Português): A Leafense V1 permite o uso, estudo, modificação, hospedagem e redistribuição do software para fins não comerciais. Pessoas físicas e jurídicas podem hospedar instâncias oficiais ou modificadas do projeto, desde que respeitem as restrições desta licença. O uso comercial depende de autorização prévia da SH. O uso militar é permitido, desde que respeite as restrições de direitos humanos e a legislação aplicável. Forks e versões derivadas distribuídos publicamente devem disponibilizar seu código-fonte e preservar as condições desta licença. É obrigatória a atribuição aos autores originais e à SH. A SH pode modificar ou substituir esta licença sem aviso prévio. Na versão atual do Software, as alterações entram em vigor imediatamente; nas versões anteriores, entram em vigor três dias corridos após a alteração na versão atual, conforme a Seção 6.
 
