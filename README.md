@@ -62,4 +62,4 @@ No recipient, distributor, or third party may independently modify or replace th
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
 ```
 
-O uso da licença está sobre ela mesma (NO ARQUIVO "LICENSE" DESSE REPOSITÓRIO).
+License: This Leafense License V1 document is itself licensed under the terms specified in the LICENSE file located in the root directory of this same GitHub repository.
